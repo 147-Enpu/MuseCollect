@@ -1,0 +1,31 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies/build output
+node_modules/
+dist/
+build/
+coverage/
+__pycache__/
+*.pyc
+
+# Local data
+data/musecollect.db
+data/photos/*
+data/thumbs/*
+data/exports/*
+data/backups/*
+
+!data/photos/.gitkeep
+!data/thumbs/.gitkeep
+!data/exports/.gitkeep
+!data/backups/.gitkeep
+

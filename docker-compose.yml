@@ -1,0 +1,19 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "8000:8000"
+    profiles:
+      - app
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "3000:3000"
+    profiles:
+      - app
+
